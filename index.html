@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Dadi Yankee!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="music.mp3" loop></audio>
+
+<!-- OPENING SCREEN -->
+<div class="container" id="startScreen">
+  <h1>🎉 Happy Birthday 🎂</h1>
+  <div class="gift-box" id="giftBox">🎁</div>
+  <p class="tap">Tap the gift</p>
+</div>
+
+<!-- SURPRISE SCREEN -->
+<div class="container hidden" id="surpriseScreen">
+  <h1> Message from your anaks</h1>
+
+  <div class="messages-box">
+    <div class="slide active">
+       From Toshii: <br> <br> ‎Happy Birthday Dadi! I wish you good health po and i hoped you are happy today! I hoped this little gift of us would make you feel Special. I'm happy to meet all of you po. Stay Strong sainyo ni Mami, and I'm always here for you guys!
+    </div>
+    <div class="slide">
+       From Bunso Kai: <br> <br>Happy Birthday to a person that is not just a friend but also our dadi. Even though we met online, you’ve become someone who feels like family to us. In your own special way, you’ve been our supportive companion/dadi  that someone who listens, cares, and gives warmth that goes beyond the screen. Your presence makes us feel understood, and supported.
+
+On your birthday, we wish you good health, peace, and endless happiness and a happy love life with mami. May your days be filled with joy, comfort, and people who appreciate you as much as we do. I'm so grateful that I met you and mami, even in the most unexpected way.
+
+Happy Birthday, Di🥳🎉🩵🎂
+    </div>
+    <div class="slide">
+       From Kuya Marky: <br> <br>HAPPY Birthday DEAR FRIEND
+
+Happy Birthday to the friend who makes ordinary days extraordinary. Wishing you a birthday full of good luck, good food, and good memories.
+    </div>
+  </div>
+
+  <button id="nextMsg">Next Message </button>
+  <button id="openLetter">Open Surprise </button>
+</div>
+
+<!-- SECRET PICTURE POPUP -->
+<div class="letter hidden" id="letter">
+  <div class="letter-content">
+    <h2>From Mami Izzy</h2>
+    <img src="secret.jpg" class="secret-img">
+    <button id="closeLetter">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
